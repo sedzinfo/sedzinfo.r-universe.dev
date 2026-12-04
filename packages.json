@@ -32,6 +32,10 @@
     "url": "https://github.com/sedzinfo/golemworldbank"
   },
   {
+    "package": "rghcard",
+    "url": "https://github.com/sedzinfo/rghcard"
+  },
+  {
     "package": "rwf",
     "url": "https://github.com/sedzinfo/rwf",
     "subdir": "rwf"
